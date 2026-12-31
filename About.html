@@ -16,73 +16,97 @@
   <meta name="twitter:description" content="Behind the scenes of FreshBite — meet our leaders and explore our passion for high-quality, sustainable food.">
   <meta name="twitter:image" content="https://freshbite.org.uk/assets/logo.png">
   <link rel="stylesheet" href="About.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
   <!-- AOS Animation Library -->
 <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="cookie-consent.css">
+  <script src="cookie-consent.js" defer></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700;800&display=swap">
+<link rel="stylesheet" href="site-responsive.css">
+<script src="site-header.js" defer></script>
+<link rel="stylesheet" href="about-layout.css">
+<link rel="stylesheet" href="site-footer.css">
 </head>
 
-<body>
- <nav class="navbar fixed w-full bg-white shadow-sm z-50" id="navbar" data-aos="fade-down">
-    <div class="container-nav">
-      <div class="navbar-wrapper">
-        <div class="logo">
-          <img src="assets/logo.png" alt="Logo" class="logo-image">
-        </div>
+<body data-page="about">
+ <nav
+      class="navbar fixed w-full bg-white shadow-sm z-50"
+      id="navbar"
+      aria-label="Main navigation"
+    >
+      <div class="container-nav">
+        <div class="navbar-wrapper">
+          <div class="logo">
+            <img
+              src="assets/logo.png"
+              alt="FreshBite UK Sandwich and Packaged Meals Logo"
+              class="logo-image"
+            />
+          </div>
 
-        <div class="nav-links desktop-only">
-          <a href="index.html" class="nav-link">Home</a>
-          <a href="Catalogue.html" class="nav-link">Catalogue</a><!--Account-->
-          <a href="Facilities.html" class="nav-link">Facilities</a>
-          <a href="About.html" class="nav-link">About</a><!--Suppliers-->
-          <a href="Contact.html" class="nav-link">Contact</a>
-        </div>
-        <div class="salsa">
-            <img src="assets/salsa.png" alt="Logo" class="salsa-img">
-        </div>
-        <div class="halal">
-            <img src="assets/hal.png" alt="Logo" class="halal-img">
-        </div>
+          <div class="nav-links desktop-only">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="Catalogue.html" class="nav-link">Catalogue</a
+            ><!--Account-->
+            <a href="Facilities.html" class="nav-link">Facilities</a>
+            <a href="About.html" class="nav-link">About</a
+            ><!--Suppliers-->
+            <a href="Contact.html" class="nav-link">Contact</a>
+          </div>
+          <span class="salsa">
+            <img
+              src="assets/salsa.png"
+              alt="SALSA Certified Food Supplier Badge - FreshBite"
+              class="salsa-img"
+              id="salsaLogo"
+            />
+          </span>
+          <div class="halal">
+            <img
+              src="assets/hal.png"
+              alt="Halal Certified Food Logo - FreshBite UK"
+              class="halal-img"
+            />
+          </div>
 
-        <button class="menu-button mobile-only" onclick="toggleMenu()">
-          <svg xmlns="http://www.w3.org/2000/svg" class="menu-icon" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg>
-        </button>
+          <button
+            class="menu-button mobile-only"
+            type="button"
+            aria-label="Open navigation"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+            onclick="toggleMenu()"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="menu-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
       </div>
-    </div>
 
-    <div class="mobile-menu hidden" id="mobile-menu">
-      <a href="index.html" class="mobile-nav-link">Home</a>
-      <a href="Catalogue.html" class="mobile-nav-link">Catalogue</a>
-      <a href="Facilities.html" class="mobile-nav-link">Facilities</a>
-      <a href="About.html" class="mobile-nav-link">About</a>
-      <a href="Contact.html" class="mobile-nav-link">Contact</a>
-    </div>
-  </nav>
+      <div class="mobile-menu hidden" id="mobile-menu">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="Catalogue.html" class="mobile-nav-link">Catalogue</a>
+        <a href="Facilities.html" class="mobile-nav-link">Facilities</a>
+        <a href="About.html" class="mobile-nav-link">About</a>
+        <a href="Contact.html" class="mobile-nav-link">Contact</a>
+      </div>
+    </nav>
 
 
-  <script>
-    // Get the navbar element
-    const navbar = document.getElementById('navbar');
-
-    // Listen for the scroll event
-    window.addEventListener('scroll', function () {
-      if (window.scrollY > 50) { // Change 50 to the scroll position where you want the color change
-        navbar.classList.add('scrolled');
-      } else {
-        navbar.classList.remove('scrolled');
-      }
-    });
-
-    function toggleMenu() {
-      const menu = document.getElementById('mobile-menu');
-      menu.classList.toggle('hidden');
-    }
-  </script>
+  
 
     <header data-aos="fade-down">
         <h1>About FreshBite</h1>
@@ -91,6 +115,7 @@
 
   <section class="about-section">
     <div class="about-text" data-aos="fade-right">
+      <p class="section-eyebrow">HOW IT ALL BEGAN</p>
       <h2>Our Story</h2>
       <p>
         FreshBite began with a simple dream — to bring people together through food. 
@@ -101,14 +126,15 @@
       </p>
     </div>
     <div class="about-image" data-aos="fade-left">
-      <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Our Restaurant"/>
+      <img loading="lazy" src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Our Restaurant"/>
     </div>
   </section>
   <section class="about-section1">
     <div class="about-image1" data-aos="fade-right">
-        <img src="assets/SONU2857.jpg" alt="Fresh Bite Product Display">
+        <img loading="lazy" src="assets/SONU2857.jpg" alt="Fresh Bite Product Display">
       </div>
     <div class="about-text1" data-aos="fade-left">
+      <p class="section-eyebrow">FRESH FOOD. EVERY DAY.</p>
       <h2>About Fresh Bite</h2>
       <p>
         <strong>Fresh Bite</strong> is a major supplier of <em>sandwiches, baguettes, ciabatta, focaccia, curries, salads, pasta,</em> and <em>noodles</em> within the food industry.
@@ -127,7 +153,8 @@
     
   </section>
   <section class="core-values">
-    <h3>What We Stand For</h3>
+    <p class="section-eyebrow">THE VALUES THAT GUIDE US</p>
+      <h3>What We Stand For</h3>
     <div class="values-grid">
         <div class="value-card" data-aos="zoom-in" data-aos-delay="100">
         <h4>Fresh Ingredients</h4>
@@ -150,6 +177,7 @@
 
   <section class="suppliers-section" id="Suppliers">
     <div class="text-area" data-aos="fade-right">
+      <p class="section-eyebrow">QUALITY STARTS AT THE SOURCE</p>
       <h2><span class="highlight">OUR SUPPLIERS</span></h2>
       <p>
         We work closely with our British farmers and suppliers to produce food of the highest
@@ -159,39 +187,35 @@
         Our meat is prepared using Halal Methods and just like our meat, our vegetables and fruit
         are also from the UK.
       </p>
-      <button>Learn More</button>
+      <a class="about-suppliers-link" href="Facilities.html">Learn More <span aria-hidden="true">&rarr;</span></a>
     </div>
     <div class="image-area" data-aos="fade-left">
-      <img src="assets/suppliers.png" alt="Farmers with produce" />
+      <img loading="lazy" src="assets/suppliers.png" alt="Farmers with produce" />
     </div>
   </section>
 
 
 
-  <section class="team" id="team-section">
-    <h1 class="h">Meet the talented team who make all this happen</h1>
+  <section class="team" id="team-section" aria-labelledby="team-heading">
+    <p class="section-eyebrow team-eyebrow">THE PEOPLE BEHIND FRESH BITE</p>
+    <h2 class="h" id="team-heading">Meet Our Leadership Team</h2>
     <div class="team-container" data-aos="fade-up">
-      <div class="team-member">
-        <img src="assets/binda.png" alt="John Doe" class="team-img" />
-        <h4>Binda Sangha</h4>
+      <article class="team-member">
+        <img loading="lazy" src="assets/binda.png" alt="Binda Sangha, Managing Director" class="team-img" />
+        <div class="team-profile-body">
+        <h3>Binda Sangha</h3>
         <p class="position">Managing Director</p>
-        <p class="description">
-    With over 30 years of experience in the UK food industry, Binda Sangha brings deep industry knowledge and a proven track record of excellence in both food production and supply chain management.
-    Having worked across a wide range of sectors—including wholesale, distribution, and retail—he has developed an in-depth understanding of the operational demands and regulatory standards that define the food business today. From ensuring food safety compliance to streamlining logistics and procurement, Binda has led teams through significant growth and transformation while maintaining the highest standards of quality.
-    Under his leadership, the company continues to build strong partnerships, implement efficient supply chain practices, and deliver reliable, high-quality food solutions to clients across the UK.
-    Binda's passion for the industry and hands-on approach inspire our team to remain focused on excellence, customer satisfaction, and continuous improvement.
-  </p>
-      </div>
-      <div class="team-member">
-        <img src="assets/jess.png" alt="Jane Smith" class="team-img" />
-        <h4>Jesse Sangha</h4>
+        <div class="team-biography"><p>With over 30 years of experience in the UK food industry, Binda Sangha brings deep industry knowledge and a proven track record of excellence in both food production and supply chain management.</p><p>Having worked across a wide range of sectors—including wholesale, distribution, and retail—he has developed an in-depth understanding of the operational demands and regulatory standards that define the food business today. From ensuring food safety compliance to streamlining logistics and procurement, Binda has led teams through significant growth and transformation while maintaining the highest standards of quality.</p><p>Under his leadership, the company continues to build strong partnerships, implement efficient supply chain practices, and deliver reliable, high-quality food solutions to clients across the UK.</p><p>Binda's passion for the industry and hands-on approach inspire our team to remain focused on excellence, customer satisfaction, and continuous improvement.</p></div>
+        </div>
+      </article>
+      <article class="team-member">
+        <img loading="lazy" src="assets/jess.png" alt="Jesse Sangha, Chief Financial Officer" class="team-img" />
+        <div class="team-profile-body">
+        <h3>Jesse Sangha</h3>
         <p class="position">Chief Financial Officer</p>
-        <p class="description">
-    With over 28 years of experience in the UK food industry, Jesse plays a pivotal role in overseeing the financial and operational backbone of our business. As our Chief Financial Officer, Jesse brings extensive expertise in managing end-to-end operations, ensuring financial stability, and driving strategic growth.
-    Throughout Jesse’s career, she has been instrumental in leading operational efficiency, overseeing payroll management, and navigating the complexities of new business development. Jesse has also played a key role in talent acquisition and team building, ensuring the company is supported by skilled professionals who align with our values and goals.
-    Jesse’s deep understanding of the food sector and hands-on leadership approach ensures that our operations remain streamlined, compliant, and scalable. With a keen eye for both detail and long-term planning, Jesse continues to guide our business toward sustained success and innovation.
-  </p>
-      </div>
+        <div class="team-biography"><p>With over 28 years of experience in the UK food industry, Jesse plays a pivotal role in overseeing the financial and operational backbone of our business. As our Chief Financial Officer, Jesse brings extensive expertise in managing end-to-end operations, ensuring financial stability, and driving strategic growth.</p><p>Throughout Jesse’s career, she has been instrumental in leading operational efficiency, overseeing payroll management, and navigating the complexities of new business development. Jesse has also played a key role in talent acquisition and team building, ensuring the company is supported by skilled professionals who align with our values and goals.</p><p>Jesse’s deep understanding of the food sector and hands-on leadership approach ensures that our operations remain streamlined, compliant, and scalable. With a keen eye for both detail and long-term planning, Jesse continues to guide our business toward sustained success and innovation.</p></div>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -204,50 +228,60 @@
       once: true
     });
   </script>
- <footer class="modern-footer">
-        <div class="footer-content">
-          <div class="footer-section brand">
-            <img src="assets/loggo1.png" alt="FreshBite Logo" class="footer-logo" />
-        
-        <div class="contact-details">
-          <a href="tel:+442084326012"></a><p><strong>Phone: </strong>+44 208 432 6012</p></a>
-          <a href="mailto:info@freshbite.org.uk" ><p><strong>Email: </strong>info@freshbite.org.uk</p></a>
-        </div></div>
-          <div class="footer-section links">
-            <h3>Quick Links</h3>
-            <ul>
-              <li><a href="index.html">Home</a></li>
-              <li><a href="Catalogue.html">Catalogue</a></li>
-              <li><a href="Facilities.html">Facilities</a></li>
+ <footer class="modern-footer" id="site-footer">
+      <div class="footer-content">
+        <div class="footer-section brand">
+          <img
+            src="assets/loggo1.png"
+            alt="FreshBite Footer Logo - Fresh Sandwiches and Packaged Meals"
+            class="footer-logo"
+          />
 
-              <li><a href="About.html">About</a></li>
-              <li><a href="Contact.html">Contact</a></li>
-            </ul>
+          <div class="contact-details">
+            <a href="tel:+442084326012"
+              ><strong>Phone: </strong>+44 208 432 6012</a
+            >
+            <a href="mailto:info@freshbite.org.uk"
+              ><p><strong>Email: </strong>info@freshbite.org.uk</p></a
+            >
           </div>
-      
-          <div class="footer-section social">
-            <h3>Follow Us</h3>
-            <div class="social-icons">
-              <a href="#"><i class="fab fa-facebook-f"></i></a>
-              <a href="#"><i class="fab fa-instagram"></i></a>
-              <a href="#"><i class="fab fa-linkedin-in"></i></a>
-              <a href="#"><i class="fab fa-youtube"></i></a>
-            </div>
-          </div>
-      
-         <!-- <div class="footer-section newsletter">
-            <h3>Subscribe</h3>
-            <form id="newsletter-form" action="subscribe.php" method="POST">
-                <input type="email" name="email" placeholder="Your email" required />
-                <button type="submit"><i class="fas fa-paper-plane"></i></button>
-              </form>
-          </div>
-        </div>-->
-      
-        <div class="footer-bottom">
-            <p>Designed by <a href="http://jaessolutions.com">JAES Solutions</a>, UK | Email: <a href="mailto:info@jaesSolutions.com">info@jaessolutions.com</a></p>
-            <p>Copyright &copy; 2025 Fresh Bite All Rights Reserved</p>
         </div>
-      </footer>
+        <div class="footer-section links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Catalogue.html">Catalogue</a></li>
+            <li><a href="Facilities.html">Facilities</a></li>
+
+            <li><a href="About.html">About</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section social">
+          <h3>Follow Us</h3>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          <a href="cookie-policy.html">Cookie Policy</a> &middot;
+          <a href="cookie-policy.html" data-cookie-settings>Cookie Settings</a>
+        </p>
+        <p><a href="privacy-notice.html">Privacy Notice</a></p>
+        <p>
+          Designed by <a href="http://jaessolutions.com">JAES Solutions</a>, UK
+          | Email:
+          <a href="mailto:info@jaesSolutions.com">info@jaessolutions.com</a>
+        </p>
+        <p>Copyright &copy; 2025 Fresh Bite All Rights Reserved</p>
+      </div>
+    </footer>
     </body>
 </html>

@@ -1,0 +1,57 @@
+/* Catalogue content only; shared header remains unchanged. */
+#catalogue-main, #catalogue-main * { box-sizing: border-box; }
+#catalogue-main { padding-top: 150px; text-align: left; }
+#catalogue-main .catalogue-intro { max-width: 800px; margin: 0 auto; padding: 36px 24px 56px; text-align: center; }
+#catalogue-main .catalogue-eyebrow { color: #638d20; font-size: 11px; font-weight: 600; letter-spacing: .14em; line-height: 1.6; margin: 0 0 12px; }
+#catalogue-main .catalogue-intro h1 { font-size: clamp(32px, 4vw, 52px); line-height: 1.25; font-weight: 400; color: #315522; margin: 0 0 20px; }
+#catalogue-main .catalogue-intro > p:last-child { font-size: 16px; line-height: 1.8; color: #666; margin: 0; }
+#catalogue-main .carousel-container { width: 100%; max-width: none; margin: 0 0 64px; padding: 32px; border-radius: 0; background: #eef4e5; position: relative; }
+#catalogue-main .carousel-header { display: flex; justify-content: space-between; align-items: center; gap: 24px; margin-bottom: 24px; }
+#catalogue-main .carousel-header h2 { font-size: 28px; font-weight: 400; margin: 0; color: #315522; }
+#catalogue-main .catalogue-browse-link { font-size: 13px; font-weight: 500; text-decoration: none; color: #446d24; display: inline-flex; gap: 16px; }
+#catalogue-main .carousel { display: flex; gap: 20px; overflow-x: auto; padding: 0 0 16px; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: #9cb477 transparent; }
+#catalogue-main .card { flex: 0 0 260px; max-width: none; display: flex; flex-direction: column; text-decoration: none; border: 1px solid #8cc63f; border-radius: 14px; background: #fff; color: #222; box-shadow: none; scroll-snap-align: start; }
+#catalogue-main .card:hover { transform: none; border-color: #8cc63f; }
+#catalogue-main .card img { width: 100%; height: 180px; object-fit: cover; padding: 0; border: 0; background: transparent; }
+#catalogue-main .card-content { padding: 20px; }
+#catalogue-main .badge { border-radius: 4px; background: #eef4e5; color: #446d24; font-size: 10px; padding: 4px 8px; margin-bottom: 10px; }
+#catalogue-main .brand { font-size: 17px; font-weight: 600; margin-bottom: 10px; }
+#catalogue-main .product-name { font-size: 13px; line-height: 1.7; color: #666; }
+#catalogue-main .catalogue-carousel-control { position: absolute; top: 57%; width: 38px; height: 38px; border: 1px solid #dce5cf; border-radius: 50%; background: white; color: #446d24; font-size: 20px; cursor: pointer; z-index: 1; }
+#catalogue-main .catalogue-prev { left: 10px; }
+#catalogue-main .catalogue-next { right: 10px; }
+#catalogue-main .catalogue-ranges { max-width: 1200px; margin: 0 auto; padding: 0 24px 72px; scroll-margin-top: 24px; }
+#catalogue-main .headerr { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; padding: 0; margin-bottom: 28px; }
+#catalogue-main .headerr h2 { font-size: clamp(25px, 3vw, 34px); font-weight: 400; margin: 0 0 10px; color: #315522; }
+#catalogue-results { font-size: 13px; color: #777; margin: 0; }
+#catalogue-main .search-bar { width: min(100%, 360px); flex: 0 1 360px; display: flex; border: 1px solid #dce4d2; border-radius: 10px; background: white; }
+#catalogue-main .search-bar:focus-within { outline: 2px solid #638d20; outline-offset: 2px; }
+#catalogue-main .search-bar input { width: 100%; min-width: 0; font: inherit; font-size: 14px; padding: 15px; }
+#catalogue-main .search-bar button { background: #638d20; border: 0; color: #fff; padding: 0 18px; cursor: pointer; }
+#catalogue-main .catalogue-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; padding: 0; margin: 0; }
+#catalogue-main .catalogue-grid > a { display: block; text-decoration: none; min-width: 0; }
+#catalogue-main .catalogue-grid > a[hidden], #catalogue-main .catalogue-empty[hidden] { display: none !important; }
+#catalogue-main .catalogue-item { width: 100%; height: 100%; padding: 0; border: 1px solid #8cc63f; border-radius: 14px; box-shadow: none; background: white; overflow: hidden; }
+#catalogue-main .catalogue-item:hover { transform: none; border-color: #8cc63f; }
+#catalogue-main .catalogue-image { display: block; width: 100%; height: 230px; object-fit: cover; padding: 0; border: 0; background: transparent; margin: 0; border-radius: 0; }
+#catalogue-main .catalogue-title { padding: 22px; font-size: 16px; font-weight: 500; text-transform: none; color: #315522; text-align: left; line-height: 1.5; }
+#catalogue-main .catalogue-title::after { content: '\2192'; float: right; color: #638d20; padding-left: 8px; }
+#catalogue-main .catalogue-empty { padding: 28px; background: #eef4e5; border-radius: 10px; font-size: 15px; line-height: 1.8; }
+#catalogue-main .catalogue-empty button { border: 0; background: none; text-decoration: underline; color: #446d24; font: inherit; cursor: pointer; padding: 0; }
+.catalogue-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+#catalogue-main a:focus-visible, #catalogue-main button:focus-visible, #productCarousel:focus-visible { outline: 3px solid #638d20; outline-offset: 4px; }
+@media (max-width: 900px) { #catalogue-main .catalogue-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) {
+  #catalogue-main { padding-top: 105px; }
+  #catalogue-main .catalogue-intro { padding: 28px 20px 36px; }
+  #catalogue-main .carousel-container { width: 100%; max-width: none; padding: 24px 20px; margin-bottom: 40px; }
+  #catalogue-main .carousel-header { align-items: flex-start; flex-direction: column; gap: 12px; }
+  #catalogue-main .card { flex-basis: min(260px, 90%); }
+  #catalogue-main .catalogue-ranges { padding: 0 20px 48px; }
+  #catalogue-main .headerr { align-items: stretch; gap: 20px; }
+  #catalogue-main .search-bar { flex: 1 1 100%; width: 100%; }
+  #catalogue-main .catalogue-grid { gap: 16px; }
+  #catalogue-main .catalogue-image { height: 160px; padding: 0; }
+  #catalogue-main .catalogue-title { padding: 16px 12px; font-size: 13px; }
+}
+@media (max-width: 380px) { #catalogue-main .catalogue-grid { grid-template-columns: minmax(0, 1fr); } #catalogue-main .catalogue-image { height: 220px; } }

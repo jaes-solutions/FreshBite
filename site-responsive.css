@@ -1,0 +1,131 @@
+/* Shared homepage header. Scope overrides to the header to preserve page designs. */
+#navbar, #navbar * { box-sizing: border-box; }
+#navbar { position: absolute; top: 0; left: 0; width: 100%; z-index: 50; font-family: 'Open Sans', Arial, sans-serif; line-height: normal; text-align: left; background: transparent; opacity: 1; color: #222; transform: none; }
+#navbar.scrolled { background: transparent; opacity: 1; color: #222; }
+#navbar .container-nav { max-width: 1440px; width: 100%; margin: auto; padding: 0 clamp(20px, 4vw, 64px); }
+#navbar .navbar-wrapper { min-height: 120px; height: auto; display: flex; align-items: center; justify-content: normal; gap: clamp(16px, 2vw, 36px); }
+#navbar .logo { margin: 0 auto 0 0; flex-shrink: 0; }
+#navbar .logo-image { display: block; width: clamp(150px, 16vw, 230px); max-width: 100%; height: auto; margin: 0; }
+#navbar .nav-links { display: flex; gap: clamp(18px, 2.3vw, 36px); align-items: center; margin: 0; }
+#navbar .nav-link { display: inline-block; text-decoration: none; font-size: 15px; font-weight: 600; padding: 12px 0; color: #222; white-space: nowrap; margin: 0; }
+#navbar .nav-link:hover, #navbar .mobile-nav-link:hover { color: #4b7400; }
+#navbar .salsa, #navbar .halal { display: block; margin: 0; flex-shrink: 0; }
+#navbar .halal-img, #navbar .salsa-img { width: 70px !important; height: 70px !important; object-fit: contain; display: block; margin: 0 !important; }
+#navbar .mobile-only { display: none; }
+#navbar .menu-button { background: transparent; border: 0; padding: 10px; margin: 0; cursor: pointer; flex-shrink: 0; width: auto; }
+#navbar .menu-icon { display: block; width: 26px; height: 26px; margin: 0; color: #222; }
+#navbar .mobile-menu { padding: 12px 24px 20px; background: #f8fbea; border-bottom: 1px solid #b6c790; box-shadow: 0 12px 20px #24340c15; }
+#navbar .mobile-nav-link { display: block; color: #222; text-decoration: none; padding: 12px; font-size: 16px; font-weight: 600; margin: 0; }
+#navbar .hidden { display: none !important; }
+#navbar a:focus-visible, #navbar button:focus-visible { outline: 3px solid #466a00; outline-offset: 5px; }
+@media (max-width: 1050px) {
+  #navbar .navbar-wrapper { gap: 16px; min-height: 104px; }
+  #navbar .logo-image { width: 155px; }
+  #navbar .nav-links { gap: 18px; }
+  #navbar .halal-img, #navbar .salsa-img { width: 52px !important; height: 52px !important; }
+}
+@media (max-width: 800px) {
+  #navbar .desktop-only { display: none; }
+  #navbar .mobile-only { display: block; }
+  #navbar .navbar-wrapper { min-height: 92px; }
+  #navbar .container-nav { padding: 0 20px; }
+  #navbar .logo-image { width: 155px; }
+  #navbar .salsa-img, #navbar .halal-img { width: 48px !important; height: 48px !important; }
+}
+@media (max-width: 420px) {
+  #navbar .navbar-wrapper { gap: 10px; min-height: 84px; }
+  #navbar .logo-image { width: 125px; }
+  #navbar .halal-img, #navbar .salsa-img { width: 38px !important; height: 38px !important; }
+  #navbar .menu-button { padding: 8px; }
+}
+/* Intrinsic sizing prevents media, forms and grid children exceeding their columns. */
+body[data-page]:not([data-page="home"]) img { max-width: 100%; }
+body[data-page]:not([data-page="home"]) :is(.catalogue-grid, .values-grid, .footer-content, .contact-container, .about-section, .about-section1, .team-container) > * { min-width: 0; }
+body[data-page="sent"] { padding-top: 120px; }
+@media (max-width: 1024px) {
+  body[data-page]:not([data-page="home"]) :is(section, main, .catalogue-grid, .contact-container, .videor, footer) { box-sizing: border-box; max-width: 100%; }
+  body[data-page]:not([data-page="home"]) :is(.footer-content, .footer-section, .footer-logo, input, textarea, iframe) { box-sizing: border-box; max-width: 100%; }
+  body[data-page]:not([data-page="home"]) .footer-bottom { margin-left: 0; margin-right: 0; overflow-wrap: anywhere; }
+  body[data-page]:not([data-page="home"]) .social-icons { margin-left: 0; justify-content: center; flex-wrap: wrap; }
+  body[data-page="catalogue"] .search-bar { max-width: 100%; }
+  body[data-page="catalogue"] .search-bar input { min-width: 0; }
+  body[data-page="facilities"] .facility-strip { flex-wrap: wrap; justify-content: center; white-space: normal; }
+  body[data-page="facilities"] .facility-box { flex: 1 1 180px; }
+}
+@media (max-width: 800px) {
+  body[data-page]:not([data-page="home"]) :is(.catalogue-grid, .values-grid) { grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); }
+  body[data-page]:not([data-page="home"]) .catalogue-grid { padding: 20px; gap: 20px; }
+  body[data-page]:not([data-page="home"]) .catalogue-item { width: 100%; min-width: 0; box-sizing: border-box; }
+  body[data-page]:not([data-page="home"]) :is(.catalogue-title, .product-info, .footer-section, .info-item) { overflow-wrap: anywhere; }
+  body[data-page]:not([data-page="home"]) .footer-content { gap: 24px; }
+  body[data-page]:not([data-page="home"]) .footer-section { flex: 1 1 220px; margin: 0; }
+  body[data-page]:not([data-page="home"]) .footer-logo { height: auto; }
+  body[data-page]:not([data-page="home"]) footer.modern-footer { margin-top: 0; }
+  body[data-page]:not([data-page="home"]) :is(.footer-bottom, .footer-section.social, .footer-section.links) { margin-top: 20px; }
+  body[data-page="product"] .header { margin-top: 120px; padding-left: 64px; padding-right: 64px; }
+  body[data-page="product"] .header h1 { font-size: clamp(25px, 6vw, 40px); overflow-wrap: anywhere; }
+  body[data-page="product"] .back-arrow { left: 16px; top: 115px; padding: 6px 10px; }
+  body[data-page="catalogue"] .headerr { flex-wrap: wrap; gap: 16px; padding: 20px; }
+  body[data-page="catalogue"] .search-bar { width: 100%; }
+  body[data-page="catalogue"] .carousel-container { padding-left: 20px; padding-right: 20px; }
+  body[data-page="about"] :is(.about-section, .about-section1) { flex-direction: column; gap: 24px; }
+  body[data-page="about"] :is(.about-text, .about-image, .about-text1, .about-image1, .image-area, .text-area) { min-width: 0; width: 100%; max-width: 100%; }
+  body[data-page="about"] :is(.about-text h2, .about-text1 h2, .h) { font-size: clamp(25px, 6vw, 36px); }
+  body[data-page="about"] .team-container { margin-bottom: 40px; }
+  body[data-page="about"] .team-member { min-width: 0; width: 90%; box-sizing: border-box; }
+  body[data-page="contact"] .videor { width: 100%; margin-left: auto; margin-right: auto; padding-top: 92px; }
+  body[data-page="contact"] .videor video { width: 100%; height: auto; }
+  body[data-page="contact"] .contact-info-bar { display: flex; margin: 16px 0 24px; padding: 16px 20px; gap: 20px; flex-direction: column; font-size: 18px; text-align: left; }
+  body[data-page="contact"] .info-item { min-width: 0; max-width: 100%; }
+  body[data-page="contact"] .contact-container { margin-top: 0; padding: 24px 20px; width: 100%; gap: 24px; align-items: stretch; }
+  body[data-page="contact"] :is(.contact-info, .map) { min-width: 0; width: 100%; max-width: 100%; flex-basis: auto; margin: 0; }
+  body[data-page="contact"] :is(form input, form textarea) { width: 100%; }
+  body[data-page="contact"] form button { margin-left: 0; }
+  body[data-page="contact"] .map iframe { min-height: 320px; }
+  body[data-page="facilities"] .parallax-image { height: clamp(420px, 80vh, 800px); background-attachment: scroll; }
+  body[data-page="facilities"] .swection { min-height: 0; }
+  body[data-page="facilities"] .text-side { min-width: 0; padding: 24px 20px; }
+  body[data-page="facilities"] .text-box { width: 100%; max-width: 100%; }
+  body[data-page="facilities"] .t22 { margin-top: 0; }
+  body[data-page="facilities"] .videor { height: auto; margin-top: 0; }
+  body[data-page="facilities"] .videor video { width: 100%; height: auto; margin: 0; }
+  body[data-page="legal"] .table-wrap { overflow-x: auto; }
+  body[data-page="sent"] { padding-top: 100px; }
+}
+@media (max-width: 480px) {
+  body[data-page]:not([data-page="home"]) .catalogue-grid { grid-template-columns: minmax(0, 1fr); }
+  body[data-page]:not([data-page="home"]) .catalogue-item.expanded { transform: none; }
+  body[data-page]:not([data-page="home"]) .footer-section { flex-basis: 100%; }
+  body[data-page="catalogue"] .catalogue-grid.single-item { flex-wrap: wrap; }
+  body[data-page="catalogue"] .catalogue-grid.single-item > * { width: 100%; }
+  body[data-page="sent"] > h1 { font-size: 2rem; padding-left: 20px; padding-right: 20px; }
+}
+@media print { #navbar { display: none; } }
+@media (max-width: 1024px) {
+  body[data-page]:not([data-page="home"]) .footer-content > .footer-bottom { flex-basis: 100%; width: 100%; }
+}
+@media (max-width: 800px) {
+  body[data-page="catalogue"] .header { margin-top: 120px; }
+}
+
+/* About typography follows the homepage; content and colours remain unchanged. */
+body[data-page="about"] { font-family: 'Poppins', Arial, sans-serif; }
+body[data-page="about"] :is(button, input, textarea) { font-family: inherit; }
+body[data-page="about"] header h1 { font-family: 'Open Sans', Arial, sans-serif; font-size: clamp(30px, 3.05vw, 58px); font-weight: 800; line-height: 1.3; letter-spacing: -.025em; }
+body[data-page="about"] :is(.about-text h2, .about-text1 h2, .text-area h2, .core-values h3, .h) { font-family: 'Poppins', Arial, sans-serif; font-size: clamp(25px, 3vw, 38px); font-weight: 300; line-height: 1.4; overflow-wrap: anywhere; }
+body[data-page="about"] :is(.about-text p, .about-text1 p, .text-area p, .description) { font-size: clamp(16px, 1.5vw, 19px); line-height: 1.8; }
+body[data-page="about"] :is(.value-card h4, .team-member h4) { font-weight: 600; line-height: 1.4; }
+body[data-page="about"] .value-card p { line-height: 1.8; }
+body[data-page="about"] .team-container { max-width: 1200px; margin-left: auto; margin-right: auto; gap: 24px; }
+body[data-page="about"] .team-member { flex: 1 1 280px; min-width: 0; box-sizing: border-box; }
+@media (max-width: 800px) {
+  body[data-page="about"] header { padding: 125px 20px 40px; }
+  body[data-page="about"] :is(.about-section, .about-section1) { margin-top: 40px; margin-bottom: 40px; padding: 0 20px; }
+  body[data-page="about"] .team-container { padding: 0 20px; }
+  body[data-page="about"] .team-member { flex: 0 1 auto; width: 100%; max-width: 500px; }
+  body[data-page="about"] .team-img { max-width: 100%; object-fit: cover; }
+  body[data-page="about"] .suppliers-section { margin-bottom: 0; }
+  body[data-page="about"] .h { padding: 0 20px; }
+  body[data-page="about"] .values-grid { grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); }
+  body[data-page="about"] .value-card { padding: 24px; }
+}

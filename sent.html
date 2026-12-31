@@ -25,8 +25,91 @@
             color: #555;
         }
     </style>
+  <link rel="stylesheet" href="cookie-consent.css">
+  <script src="cookie-consent.js" defer></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="site-responsive.css">
+<script src="site-header.js" defer></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="site-footer.css">
 </head>
-<body>
+<body data-page="sent">
+<nav
+      class="navbar fixed w-full bg-white shadow-sm z-50"
+      id="navbar"
+      aria-label="Main navigation"
+    >
+      <div class="container-nav">
+        <div class="navbar-wrapper">
+          <div class="logo">
+            <img
+              src="assets/logo.png"
+              alt="FreshBite UK Sandwich and Packaged Meals Logo"
+              class="logo-image"
+            />
+          </div>
+
+          <div class="nav-links desktop-only">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="Catalogue.html" class="nav-link">Catalogue</a
+            ><!--Account-->
+            <a href="Facilities.html" class="nav-link">Facilities</a>
+            <a href="About.html" class="nav-link">About</a
+            ><!--Suppliers-->
+            <a href="Contact.html" class="nav-link">Contact</a>
+          </div>
+          <span class="salsa">
+            <img
+              src="assets/salsa.png"
+              alt="SALSA Certified Food Supplier Badge - FreshBite"
+              class="salsa-img"
+              id="salsaLogo"
+            />
+          </span>
+          <div class="halal">
+            <img
+              src="assets/hal.png"
+              alt="Halal Certified Food Logo - FreshBite UK"
+              class="halal-img"
+            />
+          </div>
+
+          <button
+            class="menu-button mobile-only"
+            type="button"
+            aria-label="Open navigation"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+            onclick="toggleMenu()"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="menu-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-menu hidden" id="mobile-menu">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="Catalogue.html" class="mobile-nav-link">Catalogue</a>
+        <a href="Facilities.html" class="mobile-nav-link">Facilities</a>
+        <a href="About.html" class="mobile-nav-link">About</a>
+        <a href="Contact.html" class="mobile-nav-link">Contact</a>
+      </div>
+    </nav>
     <h1>Thank you for your message</h1>
     <div style="text-align: center; margin-top: 30px;">
         <a href="contact.html" style="
@@ -42,5 +125,60 @@
             Back to Contact
         </a>
     </div>
+<footer class="modern-footer" id="site-footer">
+      <div class="footer-content">
+        <div class="footer-section brand">
+          <img
+            src="assets/loggo1.png"
+            alt="FreshBite Footer Logo - Fresh Sandwiches and Packaged Meals"
+            class="footer-logo"
+          />
+
+          <div class="contact-details">
+            <a href="tel:+442084326012"
+              ><strong>Phone: </strong>+44 208 432 6012</a
+            >
+            <a href="mailto:info@freshbite.org.uk"
+              ><p><strong>Email: </strong>info@freshbite.org.uk</p></a
+            >
+          </div>
+        </div>
+        <div class="footer-section links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Catalogue.html">Catalogue</a></li>
+            <li><a href="Facilities.html">Facilities</a></li>
+
+            <li><a href="About.html">About</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section social">
+          <h3>Follow Us</h3>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          <a href="cookie-policy.html">Cookie Policy</a> &middot;
+          <a href="cookie-policy.html" data-cookie-settings>Cookie Settings</a>
+        </p>
+        <p><a href="privacy-notice.html">Privacy Notice</a></p>
+        <p>
+          Designed by <a href="http://jaessolutions.com">JAES Solutions</a>, UK
+          | Email:
+          <a href="mailto:info@jaesSolutions.com">info@jaessolutions.com</a>
+        </p>
+        <p>Copyright &copy; 2025 Fresh Bite All Rights Reserved</p>
+      </div>
+    </footer>
 </body>
 </html>
