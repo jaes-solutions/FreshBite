@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Fresh Bite</title>
+  <g fill="none" stroke="#ffc400" stroke-width="3.5" stroke-linecap="round">
+    <path d="M32 3v5M18 8l3 4M46 8l-3 4M12 18h5M47 18h5"/>
+  </g>
+  <path d="M21 23v-2a11 11 0 0 1 22 0v2" fill="#ffc400"/>
+  <g stroke="#173b3c" stroke-width="2.5" stroke-linejoin="round">
+    <rect x="5" y="23" width="54" height="11" rx="3" fill="#ffa035"/>
+    <path d="M7 34h50v4q-4 6-9 1-5-5-10 0-5 5-10 0-5-5-10 0-5 5-11-1z" fill="#14852a"/>
+    <path d="m10 40 7 3 8-3 8 3 8-3 8 3 6-3 3 7H6z" fill="#ffcf19"/>
+    <rect x="8" y="47" width="48" height="6" rx="2" fill="#ee4534"/>
+    <rect x="5" y="53" width="54" height="9" rx="3" fill="#ffa035"/>
+  </g>
+</svg>
